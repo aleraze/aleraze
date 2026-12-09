@@ -23,6 +23,7 @@ If a system cannot be explained, it cannot be maintained.
 
 ## Elsewhere
 
+- 🌐 [itsos.it](https://itsos.it)
 - 💼 [LinkedIn](https://www.linkedin.com/in/alessandro-rizzi-solutions-architect/)
 - ✉️ ale.r@itsos.it
 
